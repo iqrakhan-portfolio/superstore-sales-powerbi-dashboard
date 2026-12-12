@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing Superstore sales and profit.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## What's inside
 - KPI cards for total sales and total profit
@@ -16,4 +16,4 @@ Power BI Desktop
 
 ## Files
 - `power_bi_project.pbix`: the Power BI report file
-- `dashboard.png`: dashboard screenshot
+- `Dashboard.png`: dashboard screenshot
